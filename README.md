@@ -1,0 +1,1 @@
+I created this project to understand how frontend and backend talks because I have been struggling with it . 
