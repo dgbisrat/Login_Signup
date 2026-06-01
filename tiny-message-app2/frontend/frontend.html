@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My tiny full stack app</title>
+    <style>
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+
+        button{
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-bottom: 20px;
+
+        }
+
+        p{
+            font-size: 18px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>My tiny full stack app</h1>
+
+    <button onclick="getMessage()">Get Message</button>
+    <p id="result"></p>
+
+    <h2>Home Page </h2>
+    
+    <button onclick="homePage()">Home</button>
+    <h1 id="homePageHeader"></h1>
+    <p id="homePageMessage"></p>
+    <p id="homePageFooter"></p>
+
+    <h2>Post (send message)</h2>
+    <input type="text" id="userInput" placeholder="Type something....">
+    <button onclick="doPost()">Post to backend</button>
+    <p id="postResult"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>

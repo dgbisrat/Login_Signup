@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full CRUD App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        h1 { color: #333; }
+        h2 { color: #555; margin-top: 30px; }
+        
+        button {
+            padding: 10px 20px;
+            font-size: 14px;
+            cursor: pointer;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        
+        button:hover { opacity: 0.8; transform: scale(1.02); }
+        
+        input, textarea {
+            padding: 10px;
+            margin: 5px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            width: 200px;
+        }
+        
+        .section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .message-item {
+            background: #e3f2fd;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .message-text { font-size: 16px; }
+        
+        .message-id { 
+            background: #2196f3;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 12px;
+            margin-right: 10px;
+        }
+        
+        .button-group button {
+            padding: 5px 10px;
+            font-size: 12px;
+        }
+        
+        .delete-btn { background-color: #ff4444; color: white; }
+        .update-btn { background-color: #ffa500; color: white; }
+        .get-btn { background-color: #4CAF50; color: white; }
+        .post-btn { background-color: #2196f3; color: white; }
+        
+        pre {
+            background: #f4f4f4;
+            padding: 10px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+        
+        hr { margin: 20px 0; }
+    </style>
+</head>
+<body>
+    <h1>📝 CRUD Full-Stack App</h1>
+    <p><strong>CRUD</strong> = Create (POST) + Read (GET) + Update (PUT) + Delete (DELETE)</p>
+
+    <!-- ========== SECTION 5: HOME ROUTE ========== -->
+    <div class="section">
+        <h2>🏠 Home Route (GET /)</h2>
+        <button onclick="getHome()">Get Home Info</button>
+        <div id="homeResult"></div>
+    </div>
+    
+    <!-- ========== SECTION 1: GET ALL MESSAGES ========== -->
+    <div class="section">
+        <h2>📖 READ (GET all messages)</h2>
+        <button class="get-btn" onclick="getAllMessages()">Get All Messages</button>
+        <div id="allMessages"></div>
+    </div>
+    
+    <!-- ========== SECTION 2: CREATE (POST) ========== -->
+    <div class="section">
+        <h2>➕ CREATE (POST new message)</h2>
+        <input type="text" id="newMessageText" placeholder="Enter message...">
+        <button class="post-btn" onclick="createMessage()">Create Message (POST)</button>
+        <p id="createResult"></p>
+    </div>
+    
+    <!-- ========== SECTION 3: UPDATE (PUT) ========== -->
+    <div class="section">
+        <h2>✏️ UPDATE (PUT message by ID)</h2>
+        <input type="number" id="updateId" placeholder="Message ID" style="width: 100px;">
+        <input type="text" id="updateText" placeholder="New text...">
+        <button class="update-btn" onclick="updateMessage()">Update (PUT)</button>
+        <p id="updateResult"></p>
+    </div>
+    
+    <!-- ========== SECTION 4: DELETE ========== -->
+    <div class="section">
+        <h2>🗑️ DELETE (DELETE message by ID)</h2>
+        <input type="number" id="deleteId" placeholder="Message ID" style="width: 100px;">
+        <button class="delete-btn" onclick="deleteMessage()">Delete (DELETE)</button>
+        <p id="deleteResult"></p>
+    </div>
+    
+    
+    
+    <!-- ========== SECTION 6: LIVE MESSAGE LIST ========== -->
+    <div class="section">
+        <h2>📋 Current Messages in Database</h2>
+        <button onclick="refreshMessageList()">Refresh List</button>
+        <div id="messageList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

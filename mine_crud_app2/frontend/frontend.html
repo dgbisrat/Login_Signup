@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tiny CRUD App(again)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="section">
+            <h2>Home</h2>
+            <button onclick="homeMessage()">Home</button>
+            <p id="home-result"></p>
+
+        </div>
+        <div class="section">
+            <h2>Read</h2>
+            <button onclick="getAllMessages()">Get all messages</button>
+            <p id="all-messages-result"></p>
+        </div>
+        <div class="section">
+            <h2>Create</h2>
+            <input type="text" id="createInput" placeholder="write a message">
+            <button onclick="createMessage()">Create</button>
+            <p id="create-result"></p>
+        </div>
+        <div class="section">
+            <h2>Update</h2>
+            <input type="number" id="updateId" placeholder="updateId">
+            <input type="text" id="textInput" placeholder="Enter a text..">
+            <button onclick="updateMessage()">Update</button>
+            <p id="update-result"></p>
+        </div>
+        <div class="section">
+            <h2>Delete</h2>
+            <input type="number" id="deleteId" placeholder="Enter delete ID">
+            <button onclick="deleteMessage()">Delete</button>
+            <p id="delete-result"></p>
+        </div>
+        <div class="section">
+            <h2>Current Messages </h2>
+            <p id="current-messages"></p>
+        </div>
+
+    </div>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

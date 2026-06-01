@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><div class="container">
+    
+        <h1 style="text-align: center;margin-bottom: 20px;">
+             <span style="color: blue;">C</span>
+            <span style="color: green;">R</span>
+            <span style="color: orange;">U</span>
+            <span style="color: red;">D</span>
+          Application</h1>
+    
+        <h2>Home Route</h2>
+        <button id="home-btn" onclick="getHomeInfo()">Get Home Info</button>
+        <p id="home-result"></p>
+    
+        <h2>Get all messages</h2>
+        <button class="getAll-btn" style="background-color: green;color: white;"  onclick="getAllMessages()">Get all</button>
+        <p id="getMessages"></p>
+    
+    
+        <h2>Create</h2>
+        <input type="text"  id="newText" placeholder="Enter something...">
+        <button id="create-btn" style="background-color: blue;color: white;"  onclick="createMessage()">Create</button>
+        <p id="createResult"></p>
+    
+        <h3>Update</h3>
+        <input type="number" id="updateId" placeholder="updateId">
+    
+        <input type="text" id="updateMessage" placeholder="Enter updated version of the message....">
+    
+        <button id="update-btn" style="background-color: orange;color: white;" onclick="updateMessage()">Update</button>
+        <p id="update-result"></p>
+    
+        <h2>Delete</h2>
+        <input type="number" id="deleteId" placeholder="deleteId">
+        <button style="background-color:red;color:white" id="delete-btn" onclick="deleteMessage()">Delete </button>
+        <p id="delete-result"></p>
+    
+    
+    
+        <h2>Current Messages</h2>
+        <p id="current-messages"></p>
+    
+    
+</div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
